@@ -22,6 +22,8 @@ jobs:
             python: '3.13'
           - ansible: '>=14.2,<15'
             python: '3.13'
+          - ansible: '>=15,<16'
+            python: '3.13'
     defaults:
       run:
         working-directory: ansible_collections/linuxhq/linux
@@ -53,6 +55,8 @@ jobs:
           - ansible: '>=13,<14'
             python: '3.13'
           - ansible: '>=14.2,<15'
+            python: '3.13'
+          - ansible: '>=15,<16'
             python: '3.13'
     defaults:
       run:
