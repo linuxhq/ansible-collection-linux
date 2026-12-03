@@ -1,7 +1,7 @@
 ansible>=14.4.0,<15
 ansible-lint==26.11.1
 antsibull-changelog==0.37.0
-black==26.5.1
+black==26.10.1
 blank-line-after-blocks==0.1.4
 isort==9.0.2
 jmespath==1.1.0
