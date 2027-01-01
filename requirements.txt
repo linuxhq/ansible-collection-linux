@@ -13,5 +13,5 @@ pre-commit==4.7.0
 pycryptodome==4.6.0
 pytest==9.2.0
 python-vagrant==1.0.0
-ruff==0.17.5
+ruff==0.17.8
 yamllint==1.38.0
